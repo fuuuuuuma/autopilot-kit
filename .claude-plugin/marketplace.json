@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "autopilot-kit",
+  "description": "オートパイロット・キット — /goal を整え、/loop を組む。AIに『ゴールまで自走』させるための日本語ファースト・キット。",
+  "owner": {
+    "name": "河村風真 (fuuuuuuma)"
+  },
+  "plugins": [
+    {
+      "name": "autopilot-kit",
+      "source": "./",
+      "category": "workflow",
+      "description": "goal-compass（依頼→検証可能な /goal 整形スキル）と /loop-forge（プロジェクト分析→/loop プロンプト一式生成コマンド）を束ねた統合キット。"
+    }
+  ]
+}

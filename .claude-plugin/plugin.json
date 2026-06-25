@@ -1,0 +1,18 @@
+{
+  "name": "autopilot-kit",
+  "version": "1.0.0",
+  "description": "ラフな依頼を検証可能な /goal 契約に整形し、プロジェクトに合った /loop プロンプト一式まで生成する、自律運用の地ならしキット（goal-compass スキル ＋ /loop-forge コマンド）。",
+  "author": {
+    "name": "河村風真 (fuuuuuuma)"
+  },
+  "license": "MIT",
+  "keywords": [
+    "goal",
+    "loop",
+    "autonomous",
+    "claude-code",
+    "codex",
+    "japanese",
+    "autopilot"
+  ]
+}
