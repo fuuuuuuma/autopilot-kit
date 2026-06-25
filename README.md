@@ -27,14 +27,14 @@
 
 ## インストール（Claude Code）
 
-ローカルのこのフォルダをそのまま登録できます:
+GitHub から直接登録できます:
 
 ```
-/plugin marketplace add /path/to/autopilot-kit
+/plugin marketplace add fuuuuuuma/autopilot-kit
 /plugin install autopilot-kit@autopilot-kit
 ```
 
-GitHub などに公開した場合は、`add` にそのリポジトリ URL を渡してください。
+ローカルのフォルダから入れる場合は `add` にこのフォルダの絶対パスを渡してください。
 
 ## 使い方の流れ
 
